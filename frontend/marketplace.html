@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketplace | CampusConnect</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#f7f3ed;
+    color:#3f2c1f;
+    min-height:100vh;
+    padding:30px;
+
+}
+/* ================= NAVBAR ================= */
+
+.navbar{
+
+    width:100%;
+    height:75px;
+
+    background:white;
+
+    border-radius:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 35px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    margin-bottom:30px;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.logo h2{
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+    color:#4b3324;
+
+}
+
+.dashboard-btn{
+
+    border:1px solid #d6b48c;
+    background:white;
+    color:#8b5b3d;
+
+    padding:10px 22px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.dashboard-btn:hover{
+
+    background:#f9f5ef;
+
+}
+
+/* ================= MAIN CARD ================= */
+
+.main-card{
+
+    width:100%;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:38px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+.main-card h1{
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:46px;
+    color:#4b3324;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    color:#7b7066;
+    font-size:15px;
+
+    margin-bottom:35px;
+
+}
+
+/* ================= SEARCH ================= */
+
+.search-section{
+
+    display:grid;
+
+    grid-template-columns:2fr 1.4fr 170px;
+
+    gap:18px;
+
+    align-items:end;
+
+}
+
+.field{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.field label{
+
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:8px;
+
+}
+
+.field input,
+.field select{
+
+    width:100%;
+    height:54px;
+
+    border:1px solid #e6ddd3;
+    border-radius:12px;
+
+    padding:0 18px;
+
+    font-size:15px;
+
+    background:white;
+
+}
+
+.field input:focus,
+.field select:focus{
+
+    outline:none;
+
+    border-color:#8b4b1f;
+
+}
+
+.search-btn,
+.upload-btn{
+
+    height:54px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#8b4b1f;
+
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search-btn:hover,
+.upload-btn:hover{
+
+    background:#6d3918;
+
+}
+
+/* ================= EMPTY STATE ================= */
+
+.empty-box{
+
+    margin:28px 0;
+
+    border:1px solid #ece3d8;
+
+    border-radius:16px;
+
+    min-height:180px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.empty-box .icon{
+
+    font-size:62px;
+
+    margin-bottom:10px;
+
+}
+
+.empty-box p{
+
+    color:#7b7066;
+    line-height:1.6;
+
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:30px;
+
+    color:#4b3324;
+
+    margin:25px 0 18px;
+
+}
+
+/* ================= AVAILABLE ITEMS ================= */
+
+.items-area{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:14px;
+
+    margin-bottom:35px;
+
+}
+
+.card{
+
+    background:white;
+
+    border:1px solid #ebe3d8;
+
+    border-radius:14px;
+
+    padding:14px 18px;
+
+    display:grid;
+
+    grid-template-columns:70px 1fr 90px 180px;
+
+    align-items:center;
+
+    gap:18px;
+
+    transition:.25s;
+
+}
+
+.card:hover{
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transform:translateY(-2px);
+
+}
+
+.item-image{
+
+    width:60px;
+    height:60px;
+
+    border-radius:10px;
+
+    background:#f3eee8;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:34px;
+
+}
+
+.card-info h4{
+
+    font-size:18px;
+
+    color:#4b3324;
+
+    margin-bottom:5px;
+
+}
+
+.card-info p{
+
+    color:#7b7066;
+
+    font-size:13px;
+
+}
+
+.item-price{
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#4b3324;
+
+}
+
+.card-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:10px;
+
+}
+
+.buy-btn,
+.borrow-btn{
+
+    padding:10px 24px;
+    border:none;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    min-width:100px;
+
+}
+
+/* BUY BUTTON */
+
+.buy-btn{
+
+    background:#8b4b1f;
+    color:white;
+    box-shadow:0 4px 10px rgba(139,75,31,0.25);
+
+}
+
+.buy-btn:hover{
+
+    background:#6d3918;
+    transform:translateY(-2px);
+    box-shadow:0 8px 16px rgba(139,75,31,0.35);
+
+}
+
+/* BORROW BUTTON */
+
+.borrow-btn{
+
+    background:white;
+    color:#8b4b1f;
+    border:2px solid #8b4b1f;
+    box-shadow:0 4px 10px rgba(139,75,31,0.15);
+
+}
+
+.borrow-btn:hover{
+
+    background:#8b4b1f;
+    color:white;
+    transform:translateY(-2px);
+    box-shadow:0 8px 16px rgba(139,75,31,0.30);
+
+}
+
+/* ================= DIVIDER ================= */
+
+.divider{
+
+    position:relative;
+
+    margin:30px 0;
+
+    border-top:1px solid #e6e6e6;
+
+}
+
+.divider::after{
+
+    content:"✦";
+
+    position:absolute;
+
+    top:-14px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:white;
+
+    color:#c9a27f;
+
+    padding:0 10px;
+
+    font-size:16px;
+
+}
+
+/* ================= UPLOAD SECTION ================= */
+
+#seniorMarketplaceUpload{
+
+    display:none;
+
+}
+
+.upload-section h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:30px;
+
+    color:#4b3324;
+
+    margin-bottom:18px;
+
+}
+
+.upload-form{
+
+    display:grid;
+
+    grid-template-columns:2fr 1.2fr 1fr 1.2fr 170px;
+
+    gap:18px;
+
+    align-items:end;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+    .search-section,
+    .upload-form{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .card{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .item-image{
+
+        margin:auto;
+
+    }
+
+    .card-actions{
+
+        justify-content:center;
+
+    }
+
+    .item-price{
+
+        text-align:center;
+
+    }
+
+}
+
+/* ================= END STYLE ================= */
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<div class="navbar">
+
+    <div class="logo">
+
+        <h2>CampusConnect</h2>
+
+    </div>
+
+    <button
+        class="dashboard-btn"
+        onclick="window.location.href='welcome.html'">
+
+        Dashboard
+
+    </button>
+
+</div>
+
+<!-- ================= MAIN CARD ================= -->
+
+<div class="main-card">
+
+    <h1>Student Marketplace</h1>
+
+    <p class="subtitle">
+
+        Buy or borrow essentials shared by seniors and peers.
+
+    </p>
+
+    <!-- ================= SEARCH ================= -->
+
+    <div class="search-section">
+
+        <div class="field">
+
+            <label>Item Name</label>
+
+            <input
+                type="text"
+                id="searchItem"
+                placeholder="Search for items, e.g., Calculus Book, Lab Coat...">
+
+        </div>
+
+        <div class="field">
+
+            <label>Available For</label>
+
+            <select id="searchType">
+
+                <option value="">Select</option>
+                <option value="Buy">Buy</option>
+                <option value="Borrow">Borrow</option>
+
+            </select>
+
+        </div>
+
+        <button
+            class="search-btn"
+            onclick="searchItems()">
+
+            Search
+
+        </button>
+
+    </div>
+
+    <!-- ================= EMPTY STATE ================= -->
+
+    <div class="empty-box" id="emptyState">
+
+        <div>
+
+            <div class="icon">🛍️</div>
+
+            <p>
+
+                Search for an item or choose an option to view available products.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="divider"></div>
+
+    <h2 class="section-title">
+
+        Available Items
+
+    </h2>
+
+    <div
+        class="items-area"
+        id="marketplaceResults">
+
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- ================= UPLOAD SECTION ================= -->
+
+    <div
+        class="upload-section"
+        id="seniorMarketplaceUpload">
+
+        <h3>Sell / Lend an Item</h3>
+
+        <div class="upload-form">
+                      <div class="field">
+
+                <label>Item Name</label>
+
+                <input
+                    type="text"
+                    id="itemName"
+                    placeholder="e.g., Physics Textbook">
+
+            </div>
+
+            <div class="field">
+
+                <label>Available For</label>
+
+                <select id="itemAction">
+
+                    <option value="">Select</option>
+                    <option value="Buy">Buy</option>
+                    <option value="Borrow">Borrow</option>
+                    <option value="Buy,Borrow">Buy & Borrow</option>
+
+                </select>
+
+            </div>
+
+            <div class="field">
+
+                <label>Price (₹)</label>
+
+                <input
+                    type="number"
+                    id="itemPrice"
+                    placeholder="e.g., 300">
+
+            </div>
+
+            <div class="field">
+
+                <label>Condition</label>
+
+                <select id="itemCondition">
+
+                    <option value="">Select condition</option>
+                    <option value="New">New</option>
+                    <option value="Like New">Like New</option>
+                    <option value="Good">Good</option>
+                    <option value="Used">Used</option>
+
+                </select>
+
+            </div>
+
+            <button
+                class="upload-btn"
+                onclick="addMarketItem()">
+
+                Upload Item
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= MODAL ================= -->
+
+<div
+    id="marketModal"
+    style="display:none;
+           position:fixed;
+           inset:0;
+           background:rgba(0,0,0,.45);
+           justify-content:center;
+           align-items:center;
+           z-index:1000;">
+
+    <div
+        style="background:white;
+               padding:30px;
+               border-radius:18px;
+               width:380px;
+               text-align:center;">
+
+        <h2 id="modalTitle"></h2>
+
+        <p
+            id="modalText"
+            style="margin:18px 0 25px;"></p>
+
+        <button
+            class="search-btn"
+            onclick="confirmAction()">
+
+            Confirm
+
+        </button>
+
+        <button
+            class="borrow-btn"
+            style="margin-left:12px;"
+            onclick="closeModal()">
+
+            Cancel
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/marketplace.js"></script>
+
+</body>
+</html>

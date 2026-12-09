@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | CampusConnect</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7f3ed;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:35px;
+}
+
+/* MAIN */
+
+.container{
+
+    width:1500px;
+    min-height:920px;
+
+    background:#fff;
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:52% 48%;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.15);
+
+}
+
+/* LEFT IMAGE */
+
+.left-panel{
+
+    height:100%;
+
+}
+
+.left-panel img{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+
+/* RIGHT */
+
+.right-panel{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:55px;
+
+    background:#fff;
+
+}
+
+.register-card{
+
+    width:100%;
+    max-width:540px;
+
+}
+
+/* LOGO */
+
+.logo{
+    margin-bottom:30px;
+}
+.logo h2{
+    font-family:'Poppins', sans-serif;
+    font-size:38px;
+    font-weight:600;
+    color:#5b3b26;
+    letter-spacing:0.5px;
+    margin:0;
+}
+.logo p{
+    font-size:14px;
+    color:#9a8c7c;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    margin-top:6px;
+}
+
+/* HEADING */
+
+h1{
+    font-family:'Cormorant Garamond', serif;
+    font-size:44px;
+    font-weight:700;
+    color:#3f2c1f;
+    line-height:1.15;
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    margin-top:10px;
+    margin-bottom:35px;
+
+    color:#8b8076;
+    font-size:17px;
+
+}
+
+/* LABEL */
+
+label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:500;
+
+    color:#514034;
+
+    font-size:14px;
+
+}
+
+/* INPUTS */
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input{
+
+    width:100%;
+    height:58px;
+
+    border:1px solid #eadfce;
+
+    border-radius:16px;
+
+    padding:0 18px;
+
+    font-size:15px;
+
+    background:#fff;
+
+    transition:.3s;
+
+}
+
+.input:focus{
+
+    outline:none;
+
+    border-color:#8b5b3d;
+
+    box-shadow:0 0 0 4px rgba(139,91,61,.10);
+
+}
+
+.password-box{
+
+    position:relative;
+
+}
+
+.eye{
+
+    position:absolute;
+
+    right:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:#8c7b6c;
+
+}/* ROLE SELECTOR */
+
+.role-title{
+
+    margin-bottom:10px;
+    font-size:14px;
+    color:#514034;
+    font-weight:500;
+
+}
+
+.role-switch{
+
+    display:flex;
+    background:#f4efe9;
+    padding:6px;
+    border-radius:14px;
+    margin-bottom:22px;
+
+}
+
+.role-btn{
+
+    flex:1;
+    height:48px;
+
+    border:none;
+    background:transparent;
+
+    border-radius:10px;
+
+    font-size:15px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.role-btn.active{
+
+    background:white;
+    color:#5f3b26;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+.role-btn:not(.active){
+
+    color:#8d7d6d;
+
+}
+
+/* TWO COLUMNS */
+
+.row{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+
+}
+
+/* SELECT */
+
+select.input{
+
+    appearance:none;
+    cursor:pointer;
+
+}
+
+/* BUTTON */
+
+.register-btn{
+
+    width:100%;
+    height:58px;
+
+    border:none;
+    border-radius:16px;
+
+    background:#6b4329;
+
+    color:white;
+
+    font-size:17px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-top:12px;
+
+}
+
+.register-btn:hover{
+
+    background:#55321f;
+    transform:translateY(-2px);
+
+}
+
+/* LOGIN LINK */
+
+.login-link{
+
+    text-align:center;
+    margin-top:28px;
+
+    color:#8b8076;
+
+    font-size:15px;
+
+}
+
+.login-link a{
+
+    text-decoration:none;
+    color:#6b4329;
+    font-weight:600;
+
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* MOBILE */
+
+@media(max-width:1100px){
+
+.container{
+
+    width:95%;
+    grid-template-columns:1fr;
+
+}
+
+.left-panel{
+
+    height:350px;
+
+}
+
+.right-panel{
+
+    padding:40px;
+
+}
+
+.row{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left-panel">
+
+<img src="assets/register.png" alt="CampusConnect">
+
+</div>
+
+<div class="right-panel">
+
+<div class="register-card">
+
+<div class="logo">
+    <h2>CampusConnect</h2>
+    <p>Learn • Share • Connect</p>
+</div>
+
+<h1>Create your account</h1>
+
+<p class="subtitle">
+
+Join the CampusConnect community today.
+
+</p>
+
+<form id="registerForm">
+
+<div class="input-group">
+
+<label>Full Name</label>
+
+<input
+type="text"
+class="input"
+id="name"
+placeholder="Enter your full name">
+
+</div>
+
+<div class="input-group">
+
+<label>College Email</label>
+
+<input
+type="email"
+class="input"
+id="email"
+placeholder="Enter your college email">
+
+</div>
+
+<div class="input-group password-box">
+
+<label>Password</label>
+
+<input
+type="password"
+class="input"
+id="password"
+placeholder="Create a password">
+
+<span class="eye">👁</span>
+
+</div>
+
+<div class="input-group password-box">
+
+<label>Confirm Password</label>
+
+<input
+type="password"
+class="input"
+id="confirmPassword"
+placeholder="Confirm password">
+
+<span class="eye">👁</span>
+
+</div>
+
+<p class="role-title">
+
+Register As
+
+</p>
+
+<div class="role-switch">
+
+<button
+type="button"
+class="role-btn active"
+id="juniorBtn">
+
+Junior
+
+</button>
+
+<button
+type="button"
+class="role-btn"
+id="seniorBtn">
+
+Senior
+
+</button>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Department</label>
+
+<select
+id="department"
+class="input">
+
+<option value="">Select</option>
+<option>CSE</option>
+<option>ISE</option>
+<option>AIML</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>Mechanical</option>
+<option>Civil</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Year of Study</label>
+
+<select
+id="year"
+class="input">
+
+<option value="">Select</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+
+</select>
+
+</div>
+
+</div>
+<div class="input-group">
+
+<button
+type="submit"
+class="register-btn">
+
+Create Account
+
+</button>
+
+</div>
+
+<div class="login-link">
+
+Already have an account?
+<a href="login.html">Sign In</a>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+let selectedRole = "Junior";
+
+/* ROLE BUTTONS */
+
+const juniorBtn = document.getElementById("juniorBtn");
+const seniorBtn = document.getElementById("seniorBtn");
+
+juniorBtn.onclick = () => {
+
+    selectedRole = "Junior";
+
+    juniorBtn.classList.add("active");
+    seniorBtn.classList.remove("active");
+
+};
+
+seniorBtn.onclick = () => {
+
+    selectedRole = "Senior";
+
+    seniorBtn.classList.add("active");
+    juniorBtn.classList.remove("active");
+
+};
+
+/* REGISTER */
+
+document.getElementById("registerForm").addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+    const username = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+    const confirmPassword = document.getElementById("confirmPassword").value.trim();
+    const department = document.getElementById("department").value;
+    const year = document.getElementById("year").value;
+
+    if(
+        username === "" ||
+        email === "" ||
+        password === "" ||
+        confirmPassword === "" ||
+        department === "" ||
+        year === ""
+    ){
+        alert("Please fill in all fields.");
+        return;
+    }
+
+    if(password !== confirmPassword){
+        alert("Passwords do not match.");
+        return;
+    }
+
+    try{
+
+        const response = await fetch("http://localhost:5000/register",{
+
+            method:"POST",
+
+            headers:{
+                "Content-Type":"application/json"
+            },
+
+            body:JSON.stringify({
+                username,
+                email,
+                password,
+                role:selectedRole,
+                department,
+                year
+            })
+
+        });
+
+        const data = await response.text();
+
+        alert(data);
+
+        if(data.toLowerCase().includes("success")){
+
+            window.location.href = "login.html";
+
+        }
+
+    }
+    catch(error){
+
+        alert("Server error");
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

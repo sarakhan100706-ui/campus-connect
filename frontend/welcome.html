@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Welcome | CampusConnect</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#f8f4ec;
+    overflow:hidden;
+    position:relative;
+
+}
+
+/* BACKGROUND IMAGE */
+
+.bg-image{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+}
+
+.overlay{
+
+    width:100%;
+    height:100vh;
+    position:relative;
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+    width:92%;
+   height:70px;
+   padding:0 30px;
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(12px);
+
+    margin:25px auto;
+
+    border-radius:22px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 35px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+/* LOGO */
+
+.logo{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.logo h2{
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+    color:#4b3324;
+
+}
+
+.logo span{
+
+    font-size:12px;
+    color:#8f8378;
+
+}
+
+/* RIGHT SIDE */
+
+.nav-right{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+/* PROFILE */
+
+.profile{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+}
+
+.avatar{
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:#d7d7c9;
+    color:#4f5c36;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-weight:600;
+    font-size:18px;
+
+}
+
+.arrow{
+
+    font-size:12px;
+    color:#666;
+    cursor:pointer;
+
+}
+
+/* DIVIDER */
+
+.divider{
+
+    width:1px;
+    height:28px;
+    background:#d8d8d8;
+
+}
+
+/* LOGOUT */
+
+.logout-link{
+
+    text-decoration:none;
+    color:#4b3324;
+    font-weight:500;
+
+}
+
+.logout-link:hover{
+
+    color:#7a5032;
+
+}
+
+/* USER */
+
+.user{
+
+    font-size:15px;
+    color:#5d4b3f;
+
+}
+
+.user strong{
+
+    color:#3d2c20;
+
+}
+
+/* LOGOUT */
+
+.logout-btn{
+
+    border:none;
+
+    background:#6b4329;
+
+    color:white;
+
+    padding:12px 26px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+    background:#55321f;
+
+}
+/* HERO SECTION */
+
+.hero{
+
+    width:92%;
+    margin:40px auto 0;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+/* WELCOME TEXT */
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:62px;
+
+    color:#4b3324;
+
+    margin-bottom:10px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+    color:#7d6d5f;
+
+    margin-bottom:55px;
+
+}
+
+/* BUTTONS */
+
+.features{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.feature-btn{
+
+    width:280px;
+    height:78px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.93);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.10);
+
+    font-size:19px;
+
+    font-weight:600;
+
+    color:#4b3324;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.feature-btn:hover{
+
+    transform:translateY(-6px);
+
+    background:white;
+
+    box-shadow:0 16px 35px rgba(0,0,0,.15);
+
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.navbar{
+
+    width:95%;
+    height:auto;
+
+    padding:18px;
+
+    flex-direction:column;
+    gap:15px;
+
+}
+
+.hero h1{
+
+    font-size:50px;
+
+}
+
+.hero p{
+
+    color:#556947;
+
+    font-size:20px;
+
+}
+
+.feature-btn{
+
+    width:90%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<img src="assets/welcome-bg.png"
+class="bg-image"
+alt="Campus Background">
+
+<div class="overlay">
+
+<div class="navbar">
+
+<div class="logo">
+
+<h2>CampusConnect</h2>
+
+<span>Learn • Share • Connect</span>
+
+</div>
+
+<div class="nav-right">
+
+    <div class="profile">
+
+        <div class="avatar">
+            S
+        </div>
+
+        <span>
+            Hello,
+            <strong id="username"></strong>
+        </span>
+
+        
+
+    </div>
+
+    <div class="divider"></div>
+
+    <a href="#" id="logoutBtn" class="logout-link">
+        Logout
+    </a>
+
+</div>
+
+</div>
+
+<div class="hero">
+
+<h1>Welcome to CampusConnect</h1>
+
+<p>
+
+Connect • Learn • Grow
+
+</p>
+
+<div class="features">
+
+<button
+class="feature-btn"
+id="notesBtn">
+
+📚 Notes
+
+</button>
+
+<button
+class="feature-btn"
+id="marketBtn">
+
+🛒 Marketplace
+
+</button>
+
+<button
+class="feature-btn"
+id="doubtsBtn">
+
+❓ Student Doubts
+
+</button>
+
+</div>
+
+</div>
+</div>
+
+<script>
+
+/* DISPLAY USERNAME */
+
+const username =
+localStorage.getItem("username");
+
+document.getElementById("username").textContent =
+username
+? username.split("@")[0]
+: "Guest";
+
+/* BUTTON NAVIGATION */
+
+document.getElementById("notesBtn").addEventListener("click",()=>{
+
+    window.location.href="notes.html";
+
+});
+
+document.getElementById("marketBtn").addEventListener("click",()=>{
+
+    window.location.href="marketplace.html";
+
+});
+
+document.getElementById("doubtsBtn").addEventListener("click",()=>{
+
+    window.location.href="doubts.html";
+
+});
+
+/* LOGOUT */
+
+document.getElementById("logoutBtn").addEventListener("click",()=>{
+
+    localStorage.clear();
+
+    window.location.href="login.html";
+
+});
+
+</script>
+
+</body>
+</html>
