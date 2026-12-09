@@ -11,3 +11,4 @@ The Notes module allows students to:
 
 Senior users can also access the notes upload section.
 
+Conflict demonstration: Version B from conflict-b.
