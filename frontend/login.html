@@ -1,7 +1,7 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -10,287 +10,337 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f7f3ed;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    padding: 35px;
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7f3ed;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:35px;
 }
 
-.container {
-    width: 1400px;
-    height: 820px;
-    background: white;
-    border-radius: 35px;
-    overflow: hidden;
-    display: grid;
-    grid-template-columns: 52% 48%;
-    box-shadow: 0 25px 60px rgba(0,0,0,.15);
+/* MAIN CONTAINER */
+
+.container{
+    width:1400px;
+    height:820px;
+    background:white;
+    border-radius:35px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:52% 48%;
+    box-shadow:0 25px 60px rgba(0,0,0,.15);
 }
 
-.left-panel {
-    height: 100%;
+/* LEFT IMAGE */
+
+.left-panel{
+    height:100%;
 }
 
-.left-panel img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+.left-panel img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
 }
 
-.right-panel {
-    padding: 65px 70px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+/* RIGHT PANEL */
+
+.right-panel{
+    padding:65px 70px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
 
-.login-box {
-    width: 100%;
-    max-width: 430px;
+.login-box{
+    width:100%;
+    max-width:430px;
 }
 
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 45px;
+/* LOGO */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:45px;
 }
 
-.logo-circle {
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    background: #6e4327;
-    color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 24px;
-    font-weight: 700;
+.logo-circle{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:#6e4327;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:24px;
+    font-weight:700;
 }
 
-.logo-text h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 34px;
-    color: #4d3524;
-    line-height: 1;
+.logo-text h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+    color:#4d3524;
+    line-height:1;
 }
 
-.logo-text span {
-    color: #8d7b68;
-    font-size: 13px;
+.logo-text span{
+    color:#8d7b68;
+    font-size:13px;
 }
 
-h1 {
-    font-family: 'Cormorant Garamond', serif;
-    color: #35261d;
-    font-size: 52px;
-    margin-bottom: 10px;
+/* HEADING */
+
+h1{
+    font-family:'Cormorant Garamond',serif;
+    color:#35261d;
+    font-size:52px;
+    margin-bottom:10px;
 }
 
-.subtitle {
-    color: #8f8477;
-    margin-bottom: 38px;
-    font-size: 15px;
+.subtitle{
+    color:#8f8477;
+    margin-bottom:38px;
+    font-size:15px;
 }
 
-label {
-    display: block;
-    margin-bottom: 8px;
-    color: #534234;
-    font-weight: 500;
-    font-size: 14px;
+/* LABEL */
+
+label{
+    display:block;
+    margin-bottom:8px;
+    color:#534234;
+    font-weight:500;
+    font-size:14px;
 }
 
-.input-box {
-    margin-bottom: 22px;
+/* INPUT */
+
+.input-box{
+    margin-bottom:22px;
 }
 
-.input-box input {
-    width: 100%;
-    height: 56px;
-    border: 1px solid #e4ddd4;
-    border-radius: 16px;
-    padding: 0 18px;
-    background: #fcfbfa;
-    font-size: 15px;
-    transition: .25s;
+.input-box input{
+    width:100%;
+    height:56px;
+    border:1px solid #e4ddd4;
+    border-radius:16px;
+    padding:0 18px;
+    background:#fcfbfa;
+    font-size:15px;
+    transition:.25s;
 }
 
-.input-box input:focus {
-    outline: none;
-    border-color: #8b5b3d;
-    box-shadow: 0 0 0 4px rgba(139,91,61,.12);
+.input-box input:focus{
+    outline:none;
+    border-color:#8b5b3d;
+    box-shadow:0 0 0 4px rgba(139,91,61,.12);
+}
+/* ROLE */
+
+.role-title{
+
+    margin-bottom:10px;
+    color:#534234;
+    font-weight:500;
+    font-size:14px;
+
 }
 
-.role-title {
-    margin-bottom: 10px;
-    color: #534234;
-    font-weight: 500;
-    font-size: 14px;
+.role-switch{
+
+    display:flex;
+    background:#f4efe9;
+    padding:6px;
+    border-radius:14px;
+    margin-bottom:28px;
+
 }
 
-.role-switch {
-    display: flex;
-    background: #f4efe9;
-    padding: 6px;
-    border-radius: 14px;
-    margin-bottom: 28px;
+.role-btn{
+
+    flex:1;
+    height:48px;
+
+    border:none;
+    background:transparent;
+    border-radius:10px;
+
+    font-size:15px;
+    font-weight:600;
+
+    cursor:pointer;
+    transition:.25s;
+
 }
 
-.role-btn {
-    flex: 1;
-    height: 48px;
-    border: none;
-    background: transparent;
-    border-radius: 10px;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: .25s;
+.role-btn.active{
+
+    background:white;
+    color:#5f3b26;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
 }
 
-.role-btn.active {
-    background: white;
-    color: #5f3b26;
-    box-shadow: 0 5px 18px rgba(0,0,0,.08);
+.role-btn:not(.active){
+
+    color:#8c7b6a;
+
 }
 
-.role-btn:not(.active) {
-    color: #8c7b6a;
+/* OPTIONS */
+
+.options{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+
 }
 
-.options {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 30px;
+.remember{
+
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+    font-size:14px;
+    color:#6d6258;
+
 }
 
-.remember {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 14px;
-    color: #6d6258;
+.remember input{
+
+    width:16px;
+    height:16px;
+
 }
 
-.remember input {
-    width: 16px;
-    height: 16px;
+.forgot{
+
+    text-decoration:none;
+    color:#8b5b3d;
+    font-size:14px;
+    font-weight:500;
+
 }
 
-.forgot {
-    text-decoration: none;
-    color: #8b5b3d;
-    font-size: 14px;
-    font-weight: 500;
+.forgot:hover{
+
+    text-decoration:underline;
+
 }
 
-.forgot:hover {
-    text-decoration: underline;
+/* SIGN IN */
+
+.sign-btn{
+
+    width:100%;
+    height:58px;
+
+    border:none;
+    border-radius:16px;
+
+    background:#6b4329;
+    color:white;
+
+    font-size:17px;
+    font-weight:600;
+
+    cursor:pointer;
+    transition:.3s;
+
 }
 
-.sign-btn {
-    width: 100%;
-    height: 58px;
-    border: none;
-    border-radius: 16px;
-    background: #6b4329;
-    color: white;
-    font-size: 17px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: .3s;
+.sign-btn:hover{
+
+    background:#56331f;
+    transform:translateY(-2px);
+
 }
 
-.sign-btn:hover {
-    background: #56331f;
-    transform: translateY(-2px);
+/* REGISTER */
+
+.register{
+
+    margin-top:35px;
+    text-align:center;
+    color:#84796e;
+    font-size:15px;
+
 }
 
-.register {
-    margin-top: 35px;
-    text-align: center;
-    color: #84796e;
-    font-size: 15px;
+.register a{
+
+    text-decoration:none;
+    color:#6b4329;
+    font-weight:600;
+
 }
 
-.register a {
-    text-decoration: none;
-    color: #6b4329;
-    font-weight: 600;
+.register a:hover{
+
+    text-decoration:underline;
+
 }
 
-.register a:hover {
-    text-decoration: underline;
-}
+/* MOBILE */
 
-@media(max-width: 1100px) {
-    .container {
-        width: 95%;
-        height: auto;
-        grid-template-columns: 1fr;
+@media(max-width:1100px){
+
+    .container{
+
+        width:95%;
+        height:auto;
+        grid-template-columns:1fr;
+
     }
 
-    .left-panel {
-        height: 350px;
+    .left-panel{
+
+        height:350px;
+
     }
 
-    .right-panel {
-        padding: 50px 35px;
+    .right-panel{
+
+        padding:50px 35px;
+
     }
 
-    h1 {
-        font-size: 42px;
+    h1{
+
+        font-size:42px;
+
     }
+
 }
 
-@media(max-width: 600px) {
-    body {
-        padding: 15px;
-    }
-
-    .left-panel {
-        height: 220px;
-    }
-
-    .right-panel {
-        padding: 35px 22px;
-    }
-
-    .logo {
-        margin-bottom: 30px;
-    }
-
-    h1 {
-        font-size: 38px;
-    }
-
-    .options {
-        gap: 10px;
-        flex-wrap: wrap;
-    }
-}
 </style>
-</head>
 
+</head>
 <body>
 
 <div class="container">
 
     <div class="left-panel">
+
         <img src="assets/login.png" alt="Campus">
+
     </div>
 
     <div class="right-panel">
@@ -299,7 +349,9 @@ label {
 
             <div class="logo">
 
-                <div class="logo-circle">C</div>
+                <div class="logo-circle">
+                    C
+                </div>
 
                 <div class="logo-text">
                     <h2>CampusConnect</h2>
@@ -317,26 +369,30 @@ label {
             <form id="loginForm">
 
                 <div class="input-box">
-                    <label for="email">Email Address</label>
+
+                    <label>Email Address</label>
 
                     <input
                         type="email"
                         id="email"
-                        placeholder="Enter your email"
-                        required>
+                        placeholder="Enter your email">
+
                 </div>
 
                 <div class="input-box">
-                    <label for="password">Password</label>
+
+                    <label>Password</label>
 
                     <input
                         type="password"
                         id="password"
-                        placeholder="Enter your password"
-                        required>
+                        placeholder="Enter your password">
+
                 </div>
 
-                <p class="role-title">Login As</p>
+                <p class="role-title">
+                    Login As
+                </p>
 
                 <div class="role-switch">
 
@@ -359,25 +415,38 @@ label {
                 <div class="options">
 
                     <label class="remember">
+
                         <input type="checkbox">
+
                         Remember me
+
                     </label>
 
                     <a href="#" class="forgot">
+
                         Forgot Password?
+
                     </a>
 
                 </div>
 
-                <button type="submit" class="sign-btn">
+                <button
+                    type="submit"
+                    class="sign-btn">
+
                     Sign In
+
                 </button>
 
             </form>
 
             <div class="register">
+
                 Don't have an account?
-                <a href="register.html">Create one</a>
+                <a href="register.html">
+                    Create one
+                </a>
+
             </div>
 
         </div>
@@ -387,15 +456,14 @@ label {
 </div>
 
 <script>
+    let selectedRole = "Junior";
 
-let selectedRole = "Junior";
+/* ROLE SWITCH */
 
 const juniorBtn = document.getElementById("juniorBtn");
 const seniorBtn = document.getElementById("seniorBtn");
 
-/* ROLE SWITCH */
-
-juniorBtn.addEventListener("click", function() {
+juniorBtn.addEventListener("click", () => {
 
     selectedRole = "Junior";
 
@@ -404,7 +472,7 @@ juniorBtn.addEventListener("click", function() {
 
 });
 
-seniorBtn.addEventListener("click", function() {
+seniorBtn.addEventListener("click", () => {
 
     selectedRole = "Senior";
 
@@ -413,25 +481,65 @@ seniorBtn.addEventListener("click", function() {
 
 });
 
+
 /* LOGIN */
 
-document.getElementById("loginForm").addEventListener("submit", function(e) {
+document.getElementById("loginForm").addEventListener("submit", async function(e){
 
     e.preventDefault();
 
     const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value.trim();
 
-    if (email === "" || password === "") {
-        alert("Please enter both email and password.");
+    if(email === "" || password === ""){
+
+        alert("Please enter both email and password");
         return;
+
     }
 
-    sessionStorage.setItem("campusLoggedIn", "true");
-    sessionStorage.setItem("role", selectedRole);
-    sessionStorage.setItem("username", email);
+    try{
 
-    window.location.replace("index.html");
+        const response = await fetch("http://localhost:5000/login",{
+
+            method:"POST",
+
+            headers:{
+                "Content-Type":"application/json"
+            },
+
+            body:JSON.stringify({
+                email,
+                password
+            })
+
+        });
+
+        const data = await response.text();
+
+        console.log("Server Response:", data);
+
+        if(data === "Login successful"){
+
+            localStorage.setItem("role", selectedRole);
+            localStorage.setItem("username", email);
+
+            window.location.href = "welcome.html";
+
+        }
+        else{
+
+            alert(data);
+
+        }
+
+    }
+    catch(error){
+
+        console.error(error);
+        alert("Server error");
+
+    }
 
 });
 
