@@ -36,7 +36,7 @@ async function uploadNote() {
 
         try {
 
-            const response = await fetch("http://localhost:5000/upload-note", {
+            const response = await fetch("https://campusconnect-lo7s.onrender.com/upload-note", {
                 method: "POST",
                 body: formData
             });
@@ -79,7 +79,7 @@ async function showNotes() {
 
     try {
 
-        const response = await fetch("http://localhost:5000/notes");
+        const response = await fetch("https://campusconnect-lo7s.onrender.com/notes");
         const notes = await response.json();
 
         const container = document.getElementById("notesResults");
@@ -119,7 +119,7 @@ async function showNotes() {
 
                     <a
                         class="download-btn"
-                        href="http://localhost:5000/uploads/${note.file}"
+                        href="https://campusconnect-lo7s.onrender.com/uploads/${note.file}"
                         target="_blank">
 
                         📥 Download PDF
