@@ -14,19 +14,13 @@ function showToast(message) {
 // LOGIN PAGE
 function demoLogin(event) {
   event.preventDefault();
-  showToast('Login successful (demo)');
-
-  setTimeout(() => {
-    window.location.href = 'index.html';
-  }, 1200);
+  sessionStorage.setItem('campusLoggedIn', 'true');
+  window.location.replace('index.html');
 }
 
 function googleLogin() {
-  showToast('Google login simulated (college ID)');
-
-  setTimeout(() => {
-    window.location.href = 'index.html';
-  }, 1200);
+  sessionStorage.setItem('campusLoggedIn', 'true');
+  window.location.replace('index.html');
 }
 
 // CONTACT / ASK DOUBT MODAL
