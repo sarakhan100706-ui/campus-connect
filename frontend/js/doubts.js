@@ -24,7 +24,7 @@ async function postDoubt() {
         return;
     }
 
-    const response = await fetch("http://localhost:5000/add-doubt", {
+    const response = await fetch("https://campusconnect-lo7s.onrender.com/add-doubt", {
 
         method: "POST",
 
@@ -57,7 +57,7 @@ async function postDoubt() {
 
 async function loadDoubts() {
 
-    const response = await fetch("http://localhost:5000/doubts");
+    const response = await fetch("https://campusconnect-lo7s.onrender.com/doubts");
     const doubts = await response.json();
 
     const container = document.getElementById("doubtsContainer");
@@ -183,7 +183,7 @@ async function submitAnswer() {
 
     }
 
-    const response = await fetch("http://localhost:5000/answer-doubt", {
+    const response = await fetch("https://campusconnect-lo7s.onrender.com/answer-doubt", {
 
         method: "POST",
 
@@ -218,7 +218,7 @@ async function loadNotifications() {
     if (!username) return;
 
     const response = await fetch(
-        `http://localhost:5000/notifications/${username}`
+        `https://campusconnect-lo7s.onrender.com/notifications/${username}`
     );
 
     const notifications = await response.json();
@@ -289,7 +289,7 @@ async function toggleNotifications(event) {
 
     const username = localStorage.getItem("username");
 
-    await fetch("http://localhost:5000/notifications/read", {
+    await fetch("https://campusconnect-lo7s.onrender.com/notifications/read", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
