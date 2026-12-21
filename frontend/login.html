@@ -430,6 +430,8 @@ label{
 
                 </div>
 
+                <p id="errorMsg" style="color:#c0392b; font-size:14px; margin-bottom:15px; display:none;"></p>
+
                 <button
                     type="submit"
                     class="sign-btn">
@@ -490,10 +492,12 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
 
     const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value.trim();
+    const errorMsg = document.getElementById("errorMsg");
 
     if(email === "" || password === ""){
 
-        alert("Please enter both email and password");
+        errorMsg.textContent = "Please enter both email and password";
+        errorMsg.style.display = "block";
         return;
 
     }
@@ -529,7 +533,8 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
         }
         else{
 
-            alert(data);
+            errorMsg.textContent = data;
+            errorMsg.style.display = "block";
 
         }
 
@@ -537,7 +542,8 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
     catch(error){
 
         console.error(error);
-        alert("Server error");
+        errorMsg.textContent = "Server error";
+        errorMsg.style.display = "block";
 
     }
 
