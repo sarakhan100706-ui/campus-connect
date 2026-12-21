@@ -517,6 +517,9 @@ class="input">
 </div>
 
 </div>
+
+<p id="errorMsg" style="color:#c0392b; font-size:14px; margin-bottom:10px; display:none;"></p>
+
 <div class="input-group">
 
 <button
@@ -583,6 +586,7 @@ document.getElementById("registerForm").addEventListener("submit", async functio
     const confirmPassword = document.getElementById("confirmPassword").value.trim();
     const department = document.getElementById("department").value;
     const year = document.getElementById("year").value;
+    const errorMsg = document.getElementById("errorMsg");
 
     if(
         username === "" ||
@@ -592,12 +596,14 @@ document.getElementById("registerForm").addEventListener("submit", async functio
         department === "" ||
         year === ""
     ){
-        alert("Please fill in all fields.");
+        errorMsg.textContent = "Please fill in all fields.";
+        errorMsg.style.display = "block";
         return;
     }
 
     if(password !== confirmPassword){
-        alert("Passwords do not match.");
+        errorMsg.textContent = "Passwords do not match.";
+        errorMsg.style.display = "block";
         return;
     }
 
@@ -624,18 +630,23 @@ document.getElementById("registerForm").addEventListener("submit", async functio
 
         const data = await response.text();
 
-        alert(data);
-
         if(data.toLowerCase().includes("success")){
 
             window.location.href = "login.html";
+
+        }
+        else{
+
+            errorMsg.textContent = data;
+            errorMsg.style.display = "block";
 
         }
 
     }
     catch(error){
 
-        alert("Server error");
+        errorMsg.textContent = "Server error";
+        errorMsg.style.display = "block";
 
     }
 
