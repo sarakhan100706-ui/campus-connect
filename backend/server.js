@@ -20,7 +20,7 @@ const db = mysql.createConnection({
   host: "mysql-26c138b0-sarakhan100706-649d.f.aivencloud.com",
   port: 21852,
   user: "avnadmin",
-  password: process.env.DB_PASSWORD,,
+  password: process.env.DB_PASSWORD,
   database: "defaultdb",
   ssl: { rejectUnauthorized: false }
 });
