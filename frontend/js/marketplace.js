@@ -16,7 +16,7 @@ async function addMarketItem() {
 
     try {
 
-        const response = await fetch("http://localhost:5000/add-item", {
+        const response = await fetch("https://campusconnect-lo7s.onrender.com/add-item", {
 
             method: "POST",
 
@@ -78,7 +78,7 @@ async function loadItems(){
 
     try{
 
-        const response = await fetch("http://localhost:5000/items");
+        const response = await fetch("https://campusconnect-lo7s.onrender.com/items");
 
         const items = await response.json();
 
@@ -180,7 +180,7 @@ function closeModal(){
 }
 async function confirmAction() {
 
-    const response = await fetch("http://localhost:5000/marketplace-request", {
+    const response = await fetch("https://campusconnect-lo7s.onrender.com/marketplace-request", {
 
         method: "POST",
 
