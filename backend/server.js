@@ -17,10 +17,12 @@ app.get("/", (req, res) => {
 
 // ================= DB CONNECTION =================
 const db = mysql.createConnection({
-  host: "localhost",
-  user: "root",
-  password: "Smksak@786", // ✅ your password
-  database: "campusconnect"
+  host: "mysql-26c138b0-sarakhan100706-649d.f.aivencloud.com",
+  port: 21852,
+  user: "avnadmin",
+  password: process.env.DB_PASSWORD,,
+  database: "defaultdb",
+  ssl: { rejectUnauthorized: false }
 });
 
 db.connect((err) => {
@@ -362,6 +364,7 @@ app.post("/marketplace-request", (req, res) => {
 
 });
 // ================= START SERVER =================
-app.listen(5000, () => {
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => {
   console.log("Server running on port 5000");
 });
